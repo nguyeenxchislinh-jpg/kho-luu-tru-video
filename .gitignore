@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+thu_vien_video.db
+video_storage/
+.DS_Store
